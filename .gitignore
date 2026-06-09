@@ -1,0 +1,21 @@
+# virtualenv
+.venv/
+
+# API keys — never commit
+settings.env
+
+# Raw source data (not distributed)
+data/section-data.ndjson
+
+# Intermediate / regenerable files
+data/prepared_data.jsonl
+data/references_checkpoint.jsonl
+data/embeddings.npy
+
+# Evaluation checkpoints (append-only run state)
+data/eval_checkpoint_*.jsonl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
